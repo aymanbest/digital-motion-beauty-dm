@@ -1,0 +1,1 @@
+window.DM_DEMO={"id":"beauty-dm","name":"Hammam Yasmina","niche":{"en":"Beauty salons & spas","fr":"Salons de beauté & spas","ar":"صالونات التجميل والسبا"},"whatsapp":"212644490110","home":"https://www.digital-motion.ma/{lang}/work/#demos"};
